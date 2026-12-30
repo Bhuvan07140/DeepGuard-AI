@@ -1,0 +1,9 @@
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130
+opencv-python-headless==5.1.0.95
+numpy==2.4.6
+Pillow==13.0.0
+matplotlib==3.10.0
+scikit-learn==1.6.1
+pandas==2.2.3
+gradio==6.33.1
